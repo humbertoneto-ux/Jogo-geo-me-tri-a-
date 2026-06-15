@@ -1,0 +1,6 @@
+{
+  "name": "Mestres da Geometria",
+  "description": "Jogo educativo gamificado sobre polígonos, figuras planas e não planas para o 6º ano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
